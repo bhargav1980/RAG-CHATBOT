@@ -1,0 +1,17 @@
+# Secrets & Credentials
+.env
+
+# Local database storage
+data/
+backend/temp_uploads/
+
+# Python Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# OS specific files
+.DS_Store
+Thumbs.db
